@@ -12,23 +12,32 @@ This project aims to combine formal verification and fuzzing techniques to ident
 Proposed Architecture
 Main Verification Pipeline
 Solidity Contract
-        ↓
+        |
+        v
 Compile
-        ↓
+        |
+        v
 Bytecode
-        ↓
+        |
+        v
 Parser
-        ↓
+        |
+        v
 Symbolic Execution
-        ↓
+        |
+        v
 Path Constraints
-        ↓
+        |
+        v
 Z3 SMT Solver
-        ↓
+        |
+        v
 Invariant Verification
-        ↓
+        |
+        v
 Security Report
 Parallel Track
 Fuzzing Engine
-        ↓
+        |
+        v
 Vulnerability Discovery
