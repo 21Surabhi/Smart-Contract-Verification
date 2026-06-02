@@ -9,35 +9,33 @@ Smart contracts often manage valuable digital assets and are difficult to modify
 
 This project aims to combine formal verification and fuzzing techniques to identify vulnerabilities and verify critical security properties in smart contracts.
 
-Proposed Architecture
-Main Verification Pipeline
+## Proposed Architecture
+
+### Main Verification Pipeline
+```text
 Solidity Contract
-        |
-        v
+        ↓
 Compile
-        |
-        v
+        ↓
 Bytecode
-        |
-        v
+        ↓
 Parser
-        |
-        v
+        ↓
 Symbolic Execution
-        |
-        v
+        ↓
 Path Constraints
-        |
-        v
+        ↓
 Z3 SMT Solver
-        |
-        v
+        ↓
 Invariant Verification
-        |
-        v
+        ↓
 Security Report
-Parallel Track
+```
+
+### Parallel Track
+
+```text
 Fuzzing Engine
-        |
-        v
+        ↓
 Vulnerability Discovery
+```
